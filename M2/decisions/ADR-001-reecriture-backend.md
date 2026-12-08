@@ -35,6 +35,7 @@ Mesures faites le 2026-10-08 par lecture du code de la v1 (commit `3fef96a`) :
 
 - La **v1 est gelée** : plus de nouvelles fonctionnalités, seulement des correctifs de sécurité. Elle sert de référence fonctionnelle.
 - La **v2** est construite lot par lot, en commençant par le parcours central du fil rouge : socle (authentification, entreprises, crèches, droits) → enfants et familles → pointage → consultation famille. Les autres modules suivent s'il reste du temps.
+  - *Amendement du 2026-12-08 (Florent `[RÉEL]`) : tous les modules de la v1 sont indispensables, aucun n'est abandonné ; la bascule attend qu'ils soient tous portés en v2. Inventaire et ordre : [docs/projet/MIGRATION-V2.md](../../docs/projet/MIGRATION-V2.md).*
 - Le **front reste en Next.js + React pour l'instant**. Il bascule de Supabase vers l'API lot par lot. Le choix du front cible (Next.js ou React + Vite) fera l'objet d'ADR-002.
 - Le nouveau schéma est **conçu pour la v2** à partir de `supabase/README.md`, sans rejouer les 131 migrations. Les données de démonstration sont synthétiques.
 
